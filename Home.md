@@ -1,3 +1,2 @@
 ## 资源
-* [[代码示例|Gallery]]
-* [[API参考|Api]]
+* [[API参考|Reference]]
