@@ -7,3 +7,17 @@ mapv 是一款基于百度地图的大数据可视化工具，可以用来展示
 
 ## 浏览器支持
 Mapv使用canvas开发，支持现在被称为“现代”浏览器, 通常兼容除了IE8及IE以下版本的其他大部分浏览器。 
+
+## 使用
+```html
+<script src="dist/mapv.js" charset="utf-8"></script>
+```
+
+## 开发调试
+安装相关的node插件
+
+    npm install
+
+执行grunt监听src代码变化
+
+    grunt
