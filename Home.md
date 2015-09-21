@@ -20,9 +20,9 @@ Mapv使用canvas开发，支持现在被称为“现代”浏览器, 通常兼�
 
     npm install
 
-执行grunt监听src代码变化
+执行gulp监听src代码变化
 
-    grunt
+    gulp
 ## 帮助
 qq群：321519841
 
