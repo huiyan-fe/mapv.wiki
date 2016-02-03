@@ -1,0 +1,81 @@
+# Usage
+
+`mapvE` 是mapv的一款可视化编辑器，用户可以很方便的上传数据，并分享给他人或嵌套在自己的网站、博客中。
+
+## Account
+
+`mapvE` 采用 `github` 账号授权机制，您无需注册账号，直接使用`github`账号登陆授权即可，当然，你也可以以游客的身份进行数据的展示操作，但我们仍然强烈推荐你使用`github`账号进行登陆，只有在登陆后，您才可以持久的保存您的数据，并分享给其他人。
+
+您只需点击右上角的登陆按钮、登陆您的`github`账号、并授权`mavpE`您的`github`项目操作权限（授权后系统会自动的在您的github账号下建立一个名为`mapv_datas`的项目，用以存储项目您后续的项目数据），即可完成登陆。
+
+### 登陆示意图
+![登陆示意图](https://github.com/huiyan-fe/mapv/blob/master/doc/asset/editor/login.gif)
+ 
+## Edit
+
+### 编辑器结构如下：
+
+![编辑器示意图](https://github.com/huiyan-fe/mapv/blob/master/doc/asset/editor/intro.png)
+
+### 上传数据
+
+`mapvE` 追寻简单至上的设计原则，用户上传数据变得十分容易，只需拖动数据文件至浏览器中，我们的`mapvE`就可以智能的识别出您要上传的数据。
+
+#### 数据格式
+
+目前我们支持一下格式的数据
+
+##### 1. json格式
+
+格式如下:
+
+```json
+[{
+    "count":1,
+    "x":12908761,
+    "y":4799552
+},
+{
+    "count":2,
+    "x":12909146,
+    "y":4800251
+}]
+```
+
+其中`x`,`y`为当前点的`墨卡托`坐标，`count`为该点的权重。
+我们同样支持经纬度的数据他的格式为
+
+```json
+{
+    "lng":114.45,
+    "lat":23.42,
+    "count":3
+}
+```
+
+##### 2. csv格式
+
+我们支持如下的csv格式文件：
+
+|  x  |   y  |  count  |
+| :---: | :---: | :---: |
+|  12909146  |  4800251  |  2  |
+|  29309461  |  8400512  |  1  |
+
+同样此时的`x`,`y`字段也可以用经纬度`lng`，'lat'来替代
+
+#### 图层样式
+
+[请参阅图层样式wiki](https://github.com/huiyan-fe/mapv/wiki/%E7%A4%BA%E4%BE%8B)
+
+#### 图层调整
+
+为了方便的调整图层的层级，我们增加了极其方便的拖拽功能，你只需在图层图标上按下鼠标左键，上下拖动鼠标，就可以方便快捷的移动图层了，详情，请查阅后边的示例图片。
+
+##### 图层示例
+
+![图层示例](https://github.com/huiyan-fe/mapv/blob/master/doc/asset/editor/layer.gif)
+
+#### 分享操作
+
+![分享操作](https://github.com/huiyan-fe/mapv/blob/master/doc/asset/editor/share.gif)
